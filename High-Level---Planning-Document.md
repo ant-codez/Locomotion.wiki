@@ -17,3 +17,6 @@ The game will be made in Unreal Engine, using Blueprints as well as C++
 4) Week 4: Scoring mechanics | Adding Meshes to objects and play area
 5) Week 5: Menu / Scenes done
 6) Week 6: Polish Game | Manual Testing (QA) | Prepare game to be launched on Store Fronts.
+
+# Examples of this style of Game
+https://www.youtube.com/watch?v=dDv-PvA_tAw
