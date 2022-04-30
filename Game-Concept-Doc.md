@@ -60,7 +60,18 @@
 3. Beat a previous high score on a run
 
 ### Long Term Player Goals
-1. Compete with players on the longest run / high score 
+1. Compete with players on Global High Score
 2. Unlock all content in special shop using special currency
 3. Complete All Achievements
 4. Special 
+5. Play Modded Maps made by players
+
+## Game Systems 
+1. Game its self
+2. Sub Game Menu to allow the player to select different maps made by Us or Modded Maps
+3. Main Menu
+4. Special Currency Store used to by different "effects" that change the core gameplay in some way
+5. Skin Store? Store we use to monetize the game in some way.
+
+##Interactivity
+WORK IN PROGRESS
