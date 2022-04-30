@@ -73,5 +73,5 @@
 4. Special Currency Store used to by different "effects" that change the core gameplay in some way
 5. Skin Store? Store we use to monetize the game in some way.
 
-##Interactivity
+## Interactivity
 WORK IN PROGRESS
