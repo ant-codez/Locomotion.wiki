@@ -1,4 +1,4 @@
-# VR Headset Not Working in Unreal
+# Head Mount Display not working in Unreal Engine
 
 1. Check if the unreal engine plugin for your HMD is installed.
 
