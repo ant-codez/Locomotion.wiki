@@ -1,0 +1,12 @@
+Menu Documentation. 
+
+For now in Week 1 - 4 the Menu will not be Worked on and will be an extremely simple menu for us to save time. The Idea is as basic as it comes, When the game has loaded we place the player at the beginning of a Map and the only choice is <Start> or Maybe <Run> and then the game starts. Very Easy to pull off until we add more systems to the game.
+
+Game Systems to be added to the Menu.
+* In Game Currency Store
+* Basic Settings like: Volume Mixer, stationary mode, graphics settings, ect
+* Map Selection when more Levels are finished
+* Player Mod Selection?
+
+IDEA: Might want the menu to be a hub world where you have to click on certain objects to access the Menus. Could be cool.
+
