@@ -8,7 +8,6 @@ The game will be made in Unreal Engine, using Blueprints as well as C++
 1. Main Menu
 2. Infinite Runner Game
 3. Game Store to buy items bought through game play
-4. Multiplayer Version?
 
 # TimeLine
 1) Week 1: Finished Documentation and Planning
